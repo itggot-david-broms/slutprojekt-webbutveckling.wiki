@@ -1,3 +1,18 @@
+## 18 05 2018
+
+### Vad gjordes på lektionen?
+Jag lade till en hamburgermeny och en bakgrundsbild
+
+### Vad gick bra?
+Att få hamburgermenyn att se bra ut
+
+### Vad gick mindre bra?
+Att få bakgrundsbilden att passa in
+
+### Vad ska göras nästa gång?
+Lägga till saker på sidan och i hamburgermenyn, och göra resten av delsidorna
+
+
 ## 27 04 2018
 
 ### Vad gjordes på lektionen?
